@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Veljko\\source\\repos\\MPIAprilski2026PodB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8B8DD0-B10B-497B-91CD-D7EF8ED85B30}|MPIExample1\\MPIExample1.vcxproj|C:\\Users\\Veljko\\source\\repos\\MPIAprilski2026PodB\\MPIExample1\\MPIExample1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CB8B8DD0-B10B-497B-91CD-D7EF8ED85B30}|MPIExample1\\MPIExample1.vcxproj|solutionrelative:MPIExample1\\MPIExample1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MPIExample1.cpp",
+              "DocumentMoniker": "C:\\Users\\Veljko\\source\\repos\\MPIAprilski2026PodB\\MPIExample1\\MPIExample1.cpp",
+              "RelativeDocumentMoniker": "MPIExample1\\MPIExample1.cpp",
+              "ToolTip": "C:\\Users\\Veljko\\source\\repos\\MPIAprilski2026PodB\\MPIExample1\\MPIExample1.cpp*",
+              "RelativeToolTip": "MPIExample1\\MPIExample1.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-25T11:50:27.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
